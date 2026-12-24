@@ -10,7 +10,7 @@
 ---
 
   
-## 👨‍🎓 About Me
+## About Me
 
 I am a Computer Science student with a strong interest in **Artificial Intelligence, Machine Learning, and Data Science**, focusing on **research-driven learning**, strong theoretical foundations, and **real-world problem solving**.
 
@@ -23,7 +23,7 @@ I enjoy building structured learning systems, experimenting with models, reading
  
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Nepali Handwritten Character Recognition (CNN)
 🔗 [View Repository](https://github.com/bishwaghimire/nepali-handwritten-character-recognition-CNNs)
@@ -54,7 +54,7 @@ Tech Stack: Python, Scikit-learn, PyTorch, Pandas
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 - Advanced Deep Learning (CNN architectures, optimization techniques)
 - Research Paper Implementation
 - Mathematical Foundations for Machine Learning
