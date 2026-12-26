@@ -89,7 +89,7 @@ Tech Stack: Python, Scikit-learn, PyTorch, Pandas
 
 - Website: https://www.bishwaghimire.com.np/
 - LinkedIn: https://www.linkedin.com/in/bishwaghimire
-- Facebook: https://www.facebook.com/bishwaghimire4560
+- Facebook: https://www.facebook.com/ghimirebishwa
 - Hugging Face: https://huggingface.co/bishwaghimire
 
 
